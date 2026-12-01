@@ -23943,3 +23943,8 @@ id,date,type,model,status,lost_by,nearest_location,geo,latitude,longitude,unit,t
 48311,2026-11-27,Transport,KrAZ-255-based vehicle,Destroyed,Russia,"Leninskii, Shebekino raion","50.357303,37.103476",50.357303,37.103476,,Improvised,,,
 48312,2026-11-27,Transport,ZiL-131,Destroyed,Russia,"Polohy raion, Zaporizhzhia oblast",,,,,"KUNG, Expanded cabin",,,
 48313,2026-11-27,Transport,ZiL-131,Destroyed,Russia,"Svatove raion, Luhansk oblast",,,,,"KUNG, Expanded cabin",,,
+48332,2026-11-10,Transport,ZiL-131,Destroyed,Russia,,,,,,"Cope cage, Jammer",,,
+48333,2026-11-17,Engineering,KET-L recovery vehicle,Destroyed,Russia,"Pokrovsk raion, Donetsk oblast",,,,,"Cope cage, Additional armour",,,
+48327,2026-11-28,Infantry mobility vehicles,STS 'Sarmat-3',Destroyed,Russia,"Vasylivka raion, Zaporizhzhia oblast",,,,VDV (Russian Airborne Forces),,,,
+48328,2026-11-30,Transport,'Ulan-2' all-terrain vehicle,Destroyed,Russia,"Svatove raion, Luhansk oblast",,,,,"Cope cage, Jammer",,,
+48329,2026-11-30,Infantry fighting vehicles,MT-LB(V),Destroyed,Russia,"Kramatorsk raion, Donetsk oblast",,,,,Cope cage,,,
