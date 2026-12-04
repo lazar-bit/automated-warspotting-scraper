@@ -23951,3 +23951,4 @@ id,date,type,model,status,lost_by,nearest_location,geo,latitude,longitude,unit,t
 48346,2026-11-27,Rocket and missile artillery,220mm 9P140 BM-27 (for 9K57 'Uragan'),Destroyed,Russia,"Zavitne Bazhannia, Volnovakha raion","47.732767,36.829936",47.732767,36.829936,,"Cope cage, Loitering",,,
 48342,2026-11-30,Infantry mobility vehicles,KamAZ-53949 'Feniks',Destroyed,Russia,Kharkiv oblast,,,,,,,,
 48341,2026-12-01,Infantry fighting vehicles,MT-LB(V),Destroyed,Russia,"Dachne (Novopavlivka hromada), Synelnykove raion","48.083015,36.812665",48.083015,36.812665,,"Cope cage, Additional armour",,,
+48357,2026-12-03,Transport,ATS-59G artillery tractor,Destroyed,Russia,"Polohy raion, Zaporizhzhia oblast",,,,,"Cope cage, Hedgehog",,,
