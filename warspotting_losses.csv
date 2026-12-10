@@ -23963,3 +23963,4 @@ id,date,type,model,status,lost_by,nearest_location,geo,latitude,longitude,unit,t
 48391,2026-12-04,Self-propelled artillery,152mm 2S19(M1) 'Msta-S',Destroyed,Russia,Belgorod oblast,,,,,"Cope cage, Additional armour",,,
 48392,2026-12-05,Self-propelled artillery,152mm 2S19(M1) 'Msta-S',Destroyed,Russia,Kursk oblast,,,,,"Cope cage, Additional armour",,,
 48407,2026-12-08,Tanks,T-72*,Destroyed,Russia,Kharkiv oblast,,,,,Cope cage,,,
+48335,2026-11-24,Infantry fighting vehicles,BTR-82AT,Destroyed,Russia,"Siverskodonetsk raion, Luhansk oblast",,,,,"Cope cage, Additional armour",,,
