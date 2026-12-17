@@ -23991,3 +23991,5 @@ id,date,type,model,status,lost_by,nearest_location,geo,latitude,longitude,unit,t
 48463,2026-12-14,Towed artillery,122mm 2A18(M) D-30(A) howitzer,Destroyed,Russia,"Siverskodonetsk raion, Luhansk oblast",,,,,,,,
 48474,2026-12-15,Infantry fighting vehicles,BTR-80,Destroyed,Russia,"Zhuravka, Sumy raion","51.217966,34.984930",51.217966,34.98493,,"Cope cage, Additional armour",,,
 48476,2026-12-15,Rocket and missile artillery,122mm 2B5 BM-21 (for 9K51 'Grad'),Destroyed,Russia,"Bakhmut, Bakhmut raion","48.574091,37.960636",48.574091,37.960636,,Additional armour,,,
+48526,2026-11-19,Transport,'Ulan' all-terrain vehicle,Destroyed,Russia,"Myrnohrad, Pokrovsk raion","48.297752,37.262958",48.297752,37.262958,,,,,
+48525,2026-12-16,Tanks,T-62M Obr. 2022,Destroyed,Russia,"Pokrovsk raion, Donetsk oblast",,,,,Cope cage,,,
