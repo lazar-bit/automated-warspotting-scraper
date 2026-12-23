@@ -24014,3 +24014,7 @@ id,date,type,model,status,lost_by,nearest_location,geo,latitude,longitude,unit,t
 48556,2026-12-20,Tanks,T-80U,Destroyed,Russia,"Svatove raion, Luhansk oblast",,,,4th Guards Tank Division,Turtle,,,
 48575,2026-12-02,Towed artillery,122mm 2A18(M) D-30(A) howitzer,Damaged,Russia,East Ukraine,,,,,,,,
 48473,2026-12-13,Self-propelled artillery,120mm 2S9 'Nona-S',Destroyed,Russia,"Glushkovo raion, Kursk oblast",,,,VDV,,,,
+48578,2026-12-16,Transport,KamAZ-65117,Destroyed,Russia,,,,,,,,,
+48581,2026-12-16,Engineering,BREM-1(M) armoured recovery vehicle,Destroyed,Russia,"Stelmakhivka, Svatove raion","49.4675396,37.9124322",49.4675396,37.9124322,,,,,
+48577,2026-12-19,Infantry fighting vehicles,BMP-3 688A-sb6-2KP,Destroyed,Russia,,,,,,"Cope cage, Jammer, Additional armour",,,
+48585,2026-12-20,Transport,KamAZ 6x6,Destroyed,Russia,South Ukraine,,,,,Loitering,,,
